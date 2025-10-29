@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:untitled3/pages/Batterypercentage.dart';
 import 'package:untitled3/pages/Counter_UI/counterPage.dart';
+import 'package:untitled3/pages/NotificationsPage.dart';
 import 'package:untitled3/pages/Switch%20UI/Switch_example.dart';
 import 'package:untitled3/pages/setting/setting%20page.dart';
 class Myhome extends StatefulWidget {
@@ -43,7 +44,7 @@ class _MyhomeState extends State<Myhome> {
 
             ListTile(
               leading: Icon(Icons.notification_add_outlined),
-              title: Text("N O T I F I C A T I O N S"),
+              title: Text("S W I T C H  E X A M P L E"),
               onTap: (){
                 Navigator.of(context).pop();
                 Navigator.of(context).push(MaterialPageRoute(builder: (context) => SwitchExample(),));
@@ -67,7 +68,17 @@ class _MyhomeState extends State<Myhome> {
                 Navigator.of(context).pop();
                 Navigator.of(context).push(MaterialPageRoute(builder: (context) => BatteryPercentage(),));
               },
-            )
+            ),
+            ListTile(
+              leading: Icon(Icons.notification_add_outlined),
+              title: Text("N O T I F I C A T I O N S"),
+              onTap: (){
+                Navigator.of(context).pop();
+                Navigator.of(context).push(MaterialPageRoute(builder: (context) => NotificationsPage(),));
+
+              },
+            ),
+
           ],
         ),
       ),
